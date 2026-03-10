@@ -1,0 +1,7 @@
+{
+  "name": "Copy of RE-LIFE Aljabirya .",
+  "description": "المنصة الرائدة لإعادة التدوير في مملكة البحرين - نحو مستقبل مستدام.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
